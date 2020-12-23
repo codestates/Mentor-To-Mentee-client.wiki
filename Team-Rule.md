@@ -1,7 +1,7 @@
 
 # Code 
 
-## 변수 이름 - Camel-case
+### 변수 이름 - Camel-case
 * clientLogin
 * applyMentor
 
