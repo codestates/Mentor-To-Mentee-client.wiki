@@ -1,4 +1,4 @@
-* [홈](https://github.com/codestates/im24project2-VVS-client)
+* [홈](https://github.com/codestates/im24project2-VVS-client/wiki)
 * 팀
   * Worklog
   * [Team Rule](https://github.com/codestates/im24project2-VVS-client/wiki/Team-Rule)
