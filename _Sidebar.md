@@ -1,6 +1,9 @@
-* 홈
+* [홈](https://github.com/codestates/im24project2-VVS-client)
 * 팀
+  * Worklog
+  * Team Rule
 * 기획
   * [Prototype](https://www.figma.com/file/3dfHbuRbankkQoIuq0LUUQ/Untitled?node-id=0%3A1)
+  
   
 * 기술 레퍼런스
