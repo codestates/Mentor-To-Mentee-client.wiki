@@ -1,6 +1,6 @@
 * [홈](https://github.com/codestates/im24project2-VVS-client/wiki)
 * 팀
-  * [Worklog](https://www.notion.so/d452ea68ee884a11b7f554c4264391a2)
+  * [Worklog](https://www.notion.so/DevLog-1054e86b43c748c29fcce73d210c8dc4)
   * [Team Rule](https://github.com/codestates/im24project2-VVS-client/wiki/Team-Rule)
 * 기획
   * [Flow chart](https://github.com/codestates/Mentor-To-Mentee-client/wiki/Flow-Chart)
