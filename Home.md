@@ -18,15 +18,15 @@
 ## 사용스택
 
 ### Front End
-Library: React.js
+React.js
 
-Styling: Styled Component
+Styled Component
  
-State Management: Redux
+Redux
 
 ### Back End
-Server: Express.js
+Express.js
 
-DB: mysql
+Mysql
 
-ORM: Sequelize
+Sequelize
