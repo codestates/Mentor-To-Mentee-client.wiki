@@ -19,10 +19,14 @@
 
 ### Front End
 Library: React.js
-Styling: Styled Component 
+
+Styling: Styled Component
+ 
 State Management: Redux
 
 ### Back End
 Server: Express.js
+
 DB: mysql
+
 ORM: Sequelize
