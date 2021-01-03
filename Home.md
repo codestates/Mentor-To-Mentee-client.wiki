@@ -15,3 +15,14 @@
 
 멘토는 받은 질문에 대해 답변을 보냅니다
 
+## 사용스택
+
+### Front End
+Library: React.js
+Styling: Styled Component 
+State Management: Redux
+
+### Back End
+Server: Express.js
+DB: mysql
+ORM: Sequelize
