@@ -3,9 +3,7 @@
 ## Project Name
 
 
-### MtoM 
-
-( Mentor To Mentee )
+Mentor To Mentee (MtoM)
 
 
 
