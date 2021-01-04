@@ -1,4 +1,4 @@
-# First Project : 
+# Team VVS 2weeks Project : 
 
 ## 1. Project Name
 
@@ -30,3 +30,9 @@ Express.js
 Mysql
 
 Sequelize
+
+## 4. 작업기간
+
+2020.12.21 ~ 2021.01.04
+
+
