@@ -1,4 +1,4 @@
-# Team VVS 2weeks Project : 
+# Team VVS Project : 
 
 ## 1. Project Name
 
@@ -15,6 +15,7 @@
 
 멘토는 받은 질문에 대해 답변을 보냅니다
 
+
 ## 3. 사용스택
 
 - Front-end : React, Redux, CSS3, HTML5, React-hook, Javascript, RESTful API, React-router-dom,
@@ -23,9 +24,9 @@
 
 - Deploy : EC2 with Load Balancer , S3, for client, S3 for imgUpload ,Route53, ACM
 
-## 4. 작업기간
+## 4. 작업기간 
 
-2020.12.21 ~ 2021.01.04
+2020.12.21 ~ 2021.01.04 (2주)
 
 
 ## 5. 주요 기능
