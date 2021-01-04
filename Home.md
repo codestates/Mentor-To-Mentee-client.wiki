@@ -17,19 +17,11 @@
 
 ## 3. 사용스택
 
-### Front End
-React.js
+- front-end : react, redux, css3, html5, react-hook, javascript, RESTful API, React-router-dom,
 
-Styled Component
- 
-Redux
+- back-end : mysql, express.js, HTTPS, RESTful API, jwt, sequelize, multer-s3, MVC pattern
 
-### Back End
-Express.js
-
-Mysql
-
-Sequelize
+- deploy : EC2 with Load Balancer , S3, for client, S3 for imgUpload ,Route53, ACM
 
 ## 4. 작업기간
 
