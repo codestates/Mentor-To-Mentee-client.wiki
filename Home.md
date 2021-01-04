@@ -17,11 +17,11 @@
 
 ## 3. 사용스택
 
-- front-end : react, redux, css3, html5, react-hook, javascript, RESTful API, React-router-dom,
+- Front-end : React, Redux, CSS3, HTML5, React-hook, Javascript, RESTful API, React-router-dom,
 
-- back-end : mysql, express.js, HTTPS, RESTful API, jwt, sequelize, multer-s3, MVC pattern
+- Back-end : Mysql, Express.js, HTTPS, RESTful API, jwt, Sequelize, Multer-s3, MVC pattern
 
-- deploy : EC2 with Load Balancer , S3, for client, S3 for imgUpload ,Route53, ACM
+- Deploy : EC2 with Load Balancer , S3, for client, S3 for imgUpload ,Route53, ACM
 
 ## 4. 작업기간
 
