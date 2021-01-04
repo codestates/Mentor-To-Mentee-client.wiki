@@ -1,2 +1,2 @@
-![db scheme](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fd4c5b221-5964-43f7-a1ac-e77f1723f20d%2FUntitled.png?table=block&id=8630fefd-1818-4e04-8e2b-3d7a36f116a4&width=1820&userId=&cache=v2)
+![db scheme](https://files.slack.com/files-pri/TR5603XSB-F01HU8NKQHK/untitled__1_.png)
 
