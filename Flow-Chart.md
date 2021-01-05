@@ -5,4 +5,4 @@
 
 ## Server Flow
 
-![API flow](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F7af22803-c5a4-4571-b0d4-85f6b66f1b09%2FUntitled.png?table=block&id=0c777ba4-6684-4f14-b5d8-8f7416ca408e&width=3020&userId=&cache=v2)
+![API flow](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fddfb5f7c-8fb3-430a-a2c6-c54346466910%2FUntitled.png?table=block&id=08f34336-9a54-4825-a9af-d94a4ce163b6&width=5120&userId=&cache=v2)
