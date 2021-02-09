@@ -32,30 +32,35 @@ Mentor To Mentee는 이름에서 느껴지듯이 멘토와 멘티를 이어주�
 아직도 취직에 대한 불안함과 두려움을 가진 당신!<br>
 해당 분야에서 올바른 방향으로 성장하는 그 날까지<br>
 저희 Mentor To Mentee가 그 옆을 지키도록 하겠습니다. 🤗
-<br>                    
+<br>
+                    
 ### 🎈MentorToMentee는 이렇게 만들어졌습니다!
 
 ![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F311d6fa7-9bc7-4ad8-9a77-650ed62baa24%2F_2021-02-09_16-26-20.png?table=block&id=a8b26730-b456-400b-be82-e500c42d5be3&spaceId=e14a5112-d083-4015-b0b5-1c50ea50f51f&width=3940&userId=505f5c27-9d71-4cf4-8174-1ef8968c448d&cache=v2)
-
-                                                                                 
+<br>
 
 ### 🎈Our Project Flow!
+<br>
 
 ### Client Flow
-
 ![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fa9f055b6-4122-4c0e-b1d7-e1a2c5856016%2FFlowchart_(6).jpg?table=block&id=18605dab-4122-4792-8219-6f94f71cab53&width=3940&userId=505f5c27-9d71-4cf4-8174-1ef8968c448d&cache=v2)
 
+<br>
 ### Server Flow
 
 ![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F8e02bd8a-9e1c-4499-8ecb-4c166e4df777%2FFlowchart_(4).jpg?table=block&id=a720876e-d5e2-4650-9c66-84a785aacbdb&width=3940&userId=505f5c27-9d71-4cf4-8174-1ef8968c448d&cache=v2)
 
+<br>
 ### DB Schema
 
 ![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F20a44d77-4ac8-430c-99b4-88795a4c602a%2FUntitled.png?table=block&id=80bb1151-73e4-4c0c-bf08-18e6d69d9e33&width=3940&userId=505f5c27-9d71-4cf4-8174-1ef8968c448d&cache=v2)
 
+<br>
 ### API Doc
 [API 문서](https://www.notion.so/API-9b47c683959845bd953851fd182cbc84)
 
+<br>
+<br>
 
 ## 3. Members
 
