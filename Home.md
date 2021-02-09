@@ -43,8 +43,6 @@ Mentor To Mentee는 이름에서 느껴지듯이 멘토와 멘티를 이어주�
 
 ### 🎈Our Project Flow!
 
-<br>
-
 ### Client Flow
 
 ![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fa9f055b6-4122-4c0e-b1d7-e1a2c5856016%2FFlowchart_(6).jpg?table=block&id=18605dab-4122-4792-8219-6f94f71cab53&width=3940&userId=505f5c27-9d71-4cf4-8174-1ef8968c448d&cache=v2)
