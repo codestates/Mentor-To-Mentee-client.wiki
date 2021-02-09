@@ -1,6 +1,6 @@
 ## Client Flow
 
-![flow chart](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Ffee18274-fa20-4471-9de2-2120ba84a36f%2FUntitled.png?table=block&id=94630332-94f1-451c-aadb-f62288f50308&width=1590&userId=&cache=v2)
+![flow chart](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F67df9fe8-0691-4d63-8ec1-3d7875970ef2%2FFlowchart_(2).jpg?table=block&id=5e139ba3-71f9-470c-a045-4f2e495bca7d&width=3940&userId=505f5c27-9d71-4cf4-8174-1ef8968c448d&cache=v2)
 
 
 ## Server Flow
