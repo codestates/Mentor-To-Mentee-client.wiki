@@ -39,49 +39,7 @@ Mentor To Mentee는 이름에서 느껴지듯이 멘토와 멘티를 이어주�
 
 ![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F311d6fa7-9bc7-4ad8-9a77-650ed62baa24%2F_2021-02-09_16-26-20.png?table=block&id=a8b26730-b456-400b-be82-e500c42d5be3&spaceId=e14a5112-d083-4015-b0b5-1c50ea50f51f&width=3940&userId=505f5c27-9d71-4cf4-8174-1ef8968c448d&cache=v2)
 
-<br>
 
-### API Doc
-[API 문서](https://www.notion.so/API-9b47c683959845bd953851fd182cbc84)
-
-<br>
-<br>
-
-## 주요 기능
-
-### 회원가입 & 이메일 로그인
-
-![signup_login](https://user-images.githubusercontent.com/44192757/107332238-43afe780-6af7-11eb-82ca-f566b751c789.gif)
-
-
-### 소셜 로그인 (네이버)
-
-![naverlogin](https://user-images.githubusercontent.com/44192757/107331776-ac4a9480-6af6-11eb-8f32-7cb0d3d8588c.gif)
-
-
-### 마이페이지 설정
-
-![myPage](https://user-images.githubusercontent.com/44192757/107331541-64c40880-6af6-11eb-8f13-eb73f3bdb799.gif)
-
-
-### 멘토 지원하기
-
-![applymentor](https://user-images.githubusercontent.com/44192757/107331476-4f4ede80-6af6-11eb-89d1-4cf76e22edc4.gif)
-
-
-### 멘토 정보 설정
-
-![mentorInfo](https://user-images.githubusercontent.com/44192757/107331515-5c6bcd80-6af6-11eb-9925-20ed6899a1d4.gif)
-
-
-### 멘토에게 질문하기
-
-![askquestion](https://user-images.githubusercontent.com/44192757/107331505-5a097380-6af6-11eb-8471-a1004982d955.gif)
-
-
-### 질문에 답변하기
-
-![answer](https://user-images.githubusercontent.com/44192757/107331445-4231ef80-6af6-11eb-8103-00d1088f0a66.gif)
 
 
 
