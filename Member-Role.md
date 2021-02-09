@@ -1,6 +1,6 @@
 ## Role 🧑🏼‍💻
-- `Front-End`: 박정환, 이재원
-- `Back-End`: 강희석, 조영권
+- `Front-End`: 강희석, 조영권
+- `Back-End`: 박정환, 이재원
 
 --- 
 
