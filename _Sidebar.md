@@ -1,5 +1,5 @@
 #### Home
-- [Fessport](https://github.com/codestates/im24project2-VVS-client/wiki)
+- [Mentor-To-Mentee](https://github.com/codestates/im24project2-VVS-client/wiki)
 
 #### Team
   * [Member Role](https://github.com/codestates/Mentor-To-Mentee-client/wiki/Member-Role)
