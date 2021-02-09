@@ -48,3 +48,16 @@ Mentor To Mentee (MtoM)
 
 - 회원탈퇴
 
+![answer](https://user-images.githubusercontent.com/44192757/107331445-4231ef80-6af6-11eb-8103-00d1088f0a66.gif)
+
+![applymentor](https://user-images.githubusercontent.com/44192757/107331476-4f4ede80-6af6-11eb-89d1-4cf76e22edc4.gif)
+
+![askquestion](https://user-images.githubusercontent.com/44192757/107331505-5a097380-6af6-11eb-8471-a1004982d955.gif)
+
+![mentorInfo](https://user-images.githubusercontent.com/44192757/107331515-5c6bcd80-6af6-11eb-9925-20ed6899a1d4.gif)
+
+![myPage](https://user-images.githubusercontent.com/44192757/107331541-64c40880-6af6-11eb-8f13-eb73f3bdb799.gif)
+
+![naverlogin](https://user-images.githubusercontent.com/44192757/107331776-ac4a9480-6af6-11eb-8f32-7cb0d3d8588c.gif)
+
+![signup_login](https://user-images.githubusercontent.com/44192757/107332238-43afe780-6af7-11eb-82ca-f566b751c789.gif
