@@ -103,12 +103,18 @@ Mentor To Mentee는 이름에서 느껴지듯이 멘토와 멘티를 이어주�
         - DB Schema
         - API 문서
 
+    **[Client]**
+
+    1. 
+
     **[Server]**
 
     1. MySQL과 Sequelizer를 사용한 DB 모델링
     2. 회원가입 / 로그인 / 로그아웃 구현
-    3. Deploy a server using Docker on EC2
-    4. *Link proxy server to docker container*
+    3. Naver Oauth 구현
+    4. 유저정보 수정 API 구현
+    5. 질문 요청 및 조회 API 구현
+    6. 멘토 정보 생성, 수정, 조회 API 구현
 
 ### 박정환
 
@@ -118,16 +124,20 @@ Mentor To Mentee는 이름에서 느껴지듯이 멘토와 멘티를 이어주�
 
     **[Common]**
 
-    1. Search a reference document
-    2. Design
+    1. 프로젝트 주제 관련 레퍼런스 조사
+    2. 사전 설계 작업
+        - wire-frame
+        - flow-chart
+        - DB Schema
+        - API 문서
 
     **[Server]**
 
-    1. Set up the Jupyter Notebook as a public work space on EC2
-    2. Build a proxy server called Nginx
-    3. Deploy a server using Docker on EC2
-    4. *Link proxy server to docker container*
-
+    1. Sequelize 를 이용한 스키마 M:N 관계 셋업
+    2. 메인페이지 멘토카드 API
+    3. 계정 정보 설정, 비밀번호 재설정, 멘티정보 설정 API 
+    4. 회원가입 내가받은 질문 API
+    5. Multer-s3를 이용한 이미지 업로드 API
 
 ## 주요 기능
 
