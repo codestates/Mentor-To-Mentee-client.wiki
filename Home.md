@@ -36,7 +36,7 @@ Mentor To Mentee (MtoM)
 
 ## 주요 기능
 
-### 이메일 로그인
+### 회원가입 & 이메일 로그인
 
 ![signup_login](https://user-images.githubusercontent.com/44192757/107332238-43afe780-6af7-11eb-82ca-f566b751c789.gif)
 
