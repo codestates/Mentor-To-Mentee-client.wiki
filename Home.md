@@ -38,7 +38,7 @@ Mentor To Mentee는 이름에서 느껴지듯이 멘토와 멘티를 이어주�
  
 ### 🎈MentorToMentee는 이렇게 만들어졌습니다!
 
-![](https://www.notion.so/Wiki-472742f26f5e423e84de8efa5e91d3b9#fd81db38305b4c97b03246c68f450c62)
+![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fc7b5a833-2be2-465e-b0df-8561016d0101%2FUntitled.png?table=block&id=fd81db38-305b-4c97-b032-46c68f450c62&width=3580&userId=c83eba92-4410-44db-b4ab-38fd609f66a3&cache=v2)
 
 
 
