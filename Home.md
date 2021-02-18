@@ -1,8 +1,8 @@
+### <a href="https://github.com/codestates/Mentor-To-Mentee-client/wiki/UI-Design" target="_blank">시간이 없으시다면 서비스 시연 링크 클릭 👫!</a>
+
 # 1. Intro
 
 ![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F2e82964c-473f-4602-bff4-d5f5f39b21a4%2FUntitled.png?table=block&id=547fc80b-8503-4cf4-bf23-934070b12133&spaceId=e14a5112-d083-4015-b0b5-1c50ea50f51f&width=3940&userId=505f5c27-9d71-4cf4-8174-1ef8968c448d&cache=v2)
-
-### <a href="https://github.com/codestates/Mentor-To-Mentee-client/wiki/UI-Design" target="_blank">시간이 없으시다면 서비스 시연 링크 클릭 👫!</a>
 
 > **팀 명 :** VVS
 
